@@ -1,4 +1,4 @@
-# DEATCH NOTE
+# DEATH NOTE
 
 *Cześć Kira.*  
 *Widzę, że Twoim celem jest dbanie o dobro na świecie.*
