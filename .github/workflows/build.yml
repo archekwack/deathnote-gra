@@ -1,0 +1,25 @@
+name: Build .NET
+
+on:
+  push:
+    branches: [ "master" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Pobranie kodu
+      uses: actions/checkout@v4
+
+    - name: Instalacja .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Przywracanie pakietów
+      run: dotnet restore
+
+    - name: Kompilacja projektu
+      run: dotnet build --no-restore
